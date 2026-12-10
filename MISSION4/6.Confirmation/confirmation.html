@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FixIt – Report sent</title>
+<meta name="claude:search" content="Final confirmation page of a FixIt council problem-reporting form. A dark green sidebar shows all five steps completed, and a white card confirms the report has been sent with a tick, a report reference number, a summary of what was reported, a what-happens-next list, and Report another problem and Track this report buttons. Sized for a 1366px desktop screen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-problem">
+<header class="header-light">
+  <div class="wrap">
+    <div>
+      <div class="brand">FixIt</div>
+      <span class="tag">Kaitiakitanga: looking after our shared spaces</span>
+    </div>
+    <nav>
+      <a class="register" href="#">Register</a>
+      <a href="#">Sign in</a>
+    </nav>
+  </div>
+</header>
+
+<main class="main-top">
+  <div class="grid grid-steps">
+    <aside class="sidebar">
+      <p class="side-title">Look after the places we share.</p>
+      <p class="intro">Tell us what needs attention in your neighbourhood.</p>
+
+      <ol class="progress" aria-label="Progress">
+        <li class="is-done"><span>Problem type<small>Completed</small></span></li>
+        <li class="is-done"><span>Location<small>Completed</small></span></li>
+        <li class="is-done"><span>Details &amp; photos<small>Completed</small></span></li>
+        <li class="is-done"><span>Contact details<small>Completed</small></span></li>
+        <li class="is-done"><span>Review &amp; submit<small>Completed</small></span></li>
+      </ol>
+
+      <div class="note">
+        <h2>Not for emergencies</h2>
+        <p>If someone is in immediate danger, call 111. Do not put yourself at risk to make a report.</p>
+      </div>
+    </aside>
+
+    <section class="card card-steps">
+      <div class="success-icon icon-start">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12.5l4.5 4.5L19 7.5"/>
+        </svg>
+      </div>
+
+      <p class="eyebrow">Complete</p>
+      <h1>Your report has been sent</h1>
+      <p class="sub">Thank you, Aroha. We’ve emailed a copy to aroha@example.com.</p>
+
+      <div class="review">
+        <div class="ref-card" role="status">
+          <p class="ref-label">Your report reference</p>
+          <p class="ref-number">FIX-2026-04817</p>
+          <p class="ref-help">Keep this number. You can quote it if you contact the Council about this report.</p>
+        </div>
+
+        <section class="review-card" aria-labelledby="r-sent">
+          <div class="review-head">
+            <h2 id="r-sent">What you reported</h2>
+          </div>
+          <dl class="review-list">
+            <div><dt>Type</dt><dd>Roads &amp; footpaths</dd></div>
+            <div><dt>Location</dt><dd>24 Kōwhai Street</dd></div>
+            <div><dt>Title</dt><dd>Pothole outside 24 Kōwhai Street</dd></div>
+            <div><dt>Sent</dt><dd>10 December 2026</dd></div>
+          </dl>
+        </section>
+      </div>
+
+      <div class="callout callout-tint">
+        <strong>What happens next?</strong>
+        <ol class="next-steps">
+          <li>We’ll check your report and pass it to the right team.</li>
+          <li>We’ll email you when the status changes.</li>
+          <li>The Council will review it and send you a reply.</li>
+        </ol>
+      </div>
+
+      <div class="form-actions">
+        <a class="nav-btn nav-back" href="problem.html">Report another problem</a>
+        <a class="nav-btn nav-next" href="#">Track this report</a>
+      </div>
+      <p class="fine">If someone is in immediate danger, call 111. Do not wait for an online reply.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>FixIt is a Council service for reporting problems in your community.</span>
+    <ul>
+      <li><a href="#">Privacy statement</a></li>
+      <li><a href="#">Accessibility</a></li>
+      <li><a href="#">Contact Council</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

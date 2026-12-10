@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FixIt – Where is the problem?</title>
+<meta name="claude:search" content="Step 2 of 5 of a FixIt council problem-reporting form. A dark green sidebar shows progress with step 1 completed and step 2 current, and a white card asks where the problem is: a chosen problem type, an address search box with a Search button, a selected location summary with a change link, an optional exact-spot text box and a tip for places without a street address. Sized for a 1366px desktop screen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-problem">
+<header class="header-light">
+  <div class="wrap">
+    <div>
+      <div class="brand">FixIt</div>
+      <span class="tag">Kaitiakitanga: looking after our shared spaces</span>
+    </div>
+    <nav>
+      <a class="register" href="#">Register</a>
+      <a href="#">Sign in</a>
+    </nav>
+  </div>
+</header>
+
+<main class="main-top">
+  <div class="grid grid-steps">
+    <aside class="sidebar">
+      <p class="side-title">Look after the places we share.</p>
+      <p class="intro">Tell us what needs attention in your neighbourhood.</p>
+
+      <ol class="progress" aria-label="Progress">
+        <li class="is-done"><span>Problem type<small>Completed</small></span></li>
+        <li class="is-current" aria-current="step"><span>Location<small>Current step</small></span></li>
+        <li>Details &amp; photos</li>
+        <li>Contact details</li>
+        <li>Review &amp; submit</li>
+      </ol>
+
+      <div class="note">
+        <h2>Not for emergencies</h2>
+        <p>If someone is in immediate danger, call 111. Do not put yourself at risk to make a report.</p>
+      </div>
+    </aside>
+
+    <section class="card card-steps">
+      <p class="eyebrow">Step 2 of 5</p>
+      <h1>Where is the problem?</h1>
+      <p class="sub">Give us the location of the issue, not your home address, unless they are the same.</p>
+
+      <p class="chip">Problem type: Roads &amp; footpaths</p>
+
+      <label class="field-label" for="address">Search an address or place (required)</label>
+      <div class="search-field">
+        <input id="address" type="text" value="24 Kōwhai Street" autocomplete="off" aria-describedby="address-hint">
+        <button class="search-btn" type="button">Search</button>
+      </div>
+      <p class="hint" id="address-hint">Enter a street address, park or nearby landmark, then select a result.</p>
+
+      <div class="loc-card" aria-live="polite">
+        <p class="loc-label">Selected location</p>
+        <p class="loc-name">24 Kōwhai Street</p>
+        <p class="loc-help">Check this is where the problem is. If it is not, search again.</p>
+        <a href="#">Change location</a>
+      </div>
+
+      <label class="field-label" for="spot">Help us find the exact spot (optional)</label>
+      <textarea class="textarea" id="spot" aria-describedby="spot-hint">On the road outside number 24, beside the bus stop.</textarea>
+      <p class="hint" id="spot-hint">Add the nearest building number, intersection or landmark.</p>
+
+      <div class="callout">
+        <strong>No street address?</strong>
+        <p>Search for the nearest named place. Use the field above to describe which entrance, path or side of the road.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>FixIt is a Council service for reporting problems in your community.</span>
+    <ul>
+      <li><a href="#">Privacy statement</a></li>
+      <li><a href="#">Accessibility</a></li>
+      <li><a href="#">Contact Council</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

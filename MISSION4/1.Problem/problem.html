@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FixIt – What’s the problem?</title>
+<meta name="claude:search" content="Step 1 of 5 of a FixIt council problem-reporting form. A dark green sidebar lists the five steps and an emergency warning, and a white card asks what type of problem to report, with six radio options such as roads and footpaths, rubbish and dumping, and water and drainage, plus an urgent-safety notice. Sized for a 1366px desktop screen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-problem">
+<header class="header-light">
+  <div class="wrap">
+    <div>
+      <div class="brand">FixIt</div>
+      <span class="tag">Kaitiakitanga: looking after our shared spaces</span>
+    </div>
+    <nav>
+      <a class="register" href="#">Register</a>
+      <a href="#">Sign in</a>
+    </nav>
+  </div>
+</header>
+
+<main class="main-top">
+  <div class="grid grid-steps">
+    <aside class="sidebar">
+      <p class="side-title">Look after the places we share.</p>
+      <p class="intro">Tell us what needs attention in your neighbourhood.</p>
+
+      <ol class="progress" aria-label="Progress">
+        <li class="is-current" aria-current="step"><span>Problem type<small>Current step</small></span></li>
+        <li>Location</li>
+        <li>Details &amp; photos</li>
+        <li>Contact details</li>
+        <li>Review &amp; submit</li>
+      </ol>
+
+      <div class="note">
+        <h2>Not for emergencies</h2>
+        <p>If someone is in immediate danger, call 111. Do not put yourself at risk to make a report.</p>
+      </div>
+    </aside>
+
+    <section class="card card-steps">
+      <p class="eyebrow">Step 1 of 5</p>
+      <h1>What’s the problem?</h1>
+      <p class="sub">Choose the option that best fits. This helps us send your report to the right team.</p>
+
+      <fieldset class="options">
+        <legend>Choose one problem type (required)</legend>
+        <div class="option-list">
+          <label class="option">
+            <input type="radio" name="problem" value="roads" checked>
+            <span><span class="option-title">Roads &amp; footpaths</span><span class="option-desc">Potholes, damaged paving or kerbs</span></span>
+          </label>
+          <label class="option">
+            <input type="radio" name="problem" value="rubbish">
+            <span><span class="option-title">Rubbish &amp; dumping</span><span class="option-desc">Missed bins, litter or illegally dumped items</span></span>
+          </label>
+          <label class="option">
+            <input type="radio" name="problem" value="water">
+            <span><span class="option-title">Water &amp; drainage</span><span class="option-desc">Leaks, blocked drains or flooding</span></span>
+          </label>
+          <label class="option">
+            <input type="radio" name="problem" value="parks">
+            <span><span class="option-title">Parks &amp; public spaces</span><span class="option-desc">Playgrounds, trees or damaged facilities</span></span>
+          </label>
+          <label class="option">
+            <input type="radio" name="problem" value="streetlights">
+            <span><span class="option-title">Streetlights &amp; signs</span><span class="option-desc">Broken lights, missing or damaged signs</span></span>
+          </label>
+          <label class="option">
+            <input type="radio" name="problem" value="other">
+            <span><span class="option-title">Something else</span><span class="option-desc">Not sure? We’ll help direct your report.</span></span>
+          </label>
+        </div>
+      </fieldset>
+
+      <div class="urgent">
+        <strong>Reporting something urgent?</strong>
+        <p>Do not wait for an online reply if there is an immediate safety risk. For emergencies, call 111.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>FixIt is a Council service for reporting problems in your community.</span>
+    <ul>
+      <li><a href="#">Privacy statement</a></li>
+      <li><a href="#">Accessibility</a></li>
+      <li><a href="#">Contact Council</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FixIt – How can we contact you?</title>
+<meta name="claude:search" content="Step 4 of 5 of a FixIt council problem-reporting form. A dark green sidebar shows progress with steps 1 to 3 completed and step 4 current, and a white card asks how to contact the person: a guest-reporting notice, full name, required email address, optional mobile number, an email progress updates checkbox, a privacy note, and Back and Review your report buttons. Sized for a 1366px desktop screen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-problem">
+<header class="header-light">
+  <div class="wrap">
+    <div>
+      <div class="brand">FixIt</div>
+      <span class="tag">Kaitiakitanga: looking after our shared spaces</span>
+    </div>
+    <nav>
+      <a class="register" href="#">Register</a>
+      <a href="#">Sign in</a>
+    </nav>
+  </div>
+</header>
+
+<main class="main-top">
+  <div class="grid grid-steps">
+    <aside class="sidebar">
+      <p class="side-title">Look after the places we share.</p>
+      <p class="intro">Tell us what needs attention in your neighbourhood.</p>
+
+      <ol class="progress" aria-label="Progress">
+        <li class="is-done"><span>Problem type<small>Completed</small></span></li>
+        <li class="is-done"><span>Location<small>Completed</small></span></li>
+        <li class="is-done"><span>Details &amp; photos<small>Completed</small></span></li>
+        <li class="is-current" aria-current="step"><span>Contact details<small>Current step</small></span></li>
+        <li>Review &amp; submit</li>
+      </ol>
+
+      <div class="note">
+        <h2>Not for emergencies</h2>
+        <p>If someone is in immediate danger, call 111. Do not put yourself at risk to make a report.</p>
+      </div>
+    </aside>
+
+    <section class="card card-steps">
+      <p class="eyebrow">Step 4 of 5</p>
+      <h1>How can we contact you?</h1>
+      <p class="sub">We’ll use these details to send your report reference and ask any follow-up questions.</p>
+
+      <div class="callout callout-tint">
+        <strong>You’re reporting as a guest</strong>
+        <p>You do not need an account to submit this report.</p>
+      </div>
+
+      <label class="field-label" for="fullname">Full name (optional)</label>
+      <input class="text-input" id="fullname" type="text" value="Aroha Taylor" autocomplete="name" aria-describedby="fullname-hint">
+      <p class="hint" id="fullname-hint">Let us know what to call you.</p>
+
+      <label class="field-label" for="email">Email address (required)</label>
+      <input class="text-input" id="email" type="email" value="aroha@example.com" autocomplete="email" aria-describedby="email-hint">
+      <p class="hint" id="email-hint">Your reference and the Council’s reply will be sent here. Check for typing mistakes.</p>
+
+      <label class="field-label" for="mobile">Mobile number (optional)</label>
+      <input class="text-input" id="mobile" type="tel" placeholder="For example, 021 123 4567" autocomplete="tel" aria-describedby="mobile-hint">
+      <p class="hint" id="mobile-hint">Only used if the team needs to clarify something about this report.</p>
+
+      <label class="check opt-in">
+        <input type="checkbox" checked>
+        <span>
+          <strong>Email me progress updates (optional)</strong>
+          <small>Let me know when the status changes and when the problem is fixed. The report receipt is sent either way.</small>
+        </span>
+      </label>
+
+      <div class="callout">
+        <strong>Your contact details stay private</strong>
+        <p>We use your details to handle this report. Do not put personal information in the description or photos.</p>
+        <a href="#">Read the privacy statement</a>
+      </div>
+
+      <div class="form-actions">
+        <a class="nav-btn nav-back" href="details.html">Back</a>
+        <a class="nav-btn nav-next" href="#">Review your report</a>
+      </div>
+      <p class="fine">You’ll be able to check and edit everything before sending.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>FixIt is a Council service for reporting problems in your community.</span>
+    <ul>
+      <li><a href="#">Privacy statement</a></li>
+      <li><a href="#">Accessibility</a></li>
+      <li><a href="#">Contact Council</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

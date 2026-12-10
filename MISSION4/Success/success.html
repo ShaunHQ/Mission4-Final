@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FixIt – You’re signed in</title>
+<meta name="claude:search" content="A static sign-up page for FixIt, a council service for reporting problems in the community. A dark green panel on the left explains the service and a white card on the right confirms the person is signed in, showing a tick, a greeting, a summary of their reports and two buttons. Looks like a clean local government sign-in success page, sized for a 1366px desktop screen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div>
+      <div class="brand">FixIt</div>
+      <span class="tag">Kaitiakitanga: looking after our shared spaces</span>
+    </div>
+    <nav>
+      <a class="register" href="#">Register</a>
+      <a href="#">Sign in</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="grid">
+    <section class="hero">
+      <span class="pill">Council reporting service</span>
+      <h1>Look after the places we share.</h1>
+      <p>Report a problem in your neighbourhood, then follow it until it’s fixed. Every report gets a reply.</p>
+      <ol class="steps">
+        <li>See where each report is up to</li>
+        <li>Read the Council’s reply</li>
+        <li>Get an update when it’s fixed</li>
+      </ol>
+      <svg class="waves" viewBox="0 0 534 105" preserveAspectRatio="none" fill="none" stroke="rgb(255 255 255 / .35)" stroke-width="1.2" aria-hidden="true">
+        <path d="M0 14C60 0 110 6 180 18S320 36 380 24 480 -2 534 6"/>
+        <path d="M0 42C60 28 110 34 180 46S320 64 380 52 480 26 534 34"/>
+        <path d="M0 70C60 56 110 62 180 74S320 92 380 80 480 54 534 62"/>
+      </svg>
+    </section>
+
+    <section class="card success">
+      <div class="success-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12.5l4.5 4.5L19 7.5"/>
+        </svg>
+      </div>
+      <h2>You’re signed in</h2>
+      <p class="sub">Kia ora, Aroha.</p>
+
+      <div class="actions">
+        <div class="summary">3 reports · 1 new reply</div>
+        <a class="btn" href="#">Go to my reports</a>
+        <a class="btn btn-outline" href="#">Report an issue</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>FixIt is a Council service for reporting problems in your community.</span>
+    <ul>
+      <li><a href="#">Privacy statement</a></li>
+      <li><a href="#">Accessibility</a></li>
+      <li><a href="#">Contact Council</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

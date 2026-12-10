@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FixIt – Tell us what you’ve seen</title>
+<meta name="claude:search" content="Step 3 of 5 of a FixIt council problem-reporting form. A dark green sidebar shows progress with steps 1 and 2 completed and step 3 current, and a white card asks for a short title, a description of the problem and optional photos in a dashed upload area, with a privacy reminder and Back and Continue to contact details buttons. Sized for a 1366px desktop screen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-problem">
+<header class="header-light">
+  <div class="wrap">
+    <div>
+      <div class="brand">FixIt</div>
+      <span class="tag">Kaitiakitanga: looking after our shared spaces</span>
+    </div>
+    <nav>
+      <a class="register" href="#">Register</a>
+      <a href="#">Sign in</a>
+    </nav>
+  </div>
+</header>
+
+<main class="main-top">
+  <div class="grid grid-steps">
+    <aside class="sidebar">
+      <p class="side-title">Look after the places we share.</p>
+      <p class="intro">Tell us what needs attention in your neighbourhood.</p>
+
+      <ol class="progress" aria-label="Progress">
+        <li class="is-done"><span>Problem type<small>Completed</small></span></li>
+        <li class="is-done"><span>Location<small>Completed</small></span></li>
+        <li class="is-current" aria-current="step"><span>Details &amp; photos<small>Current step</small></span></li>
+        <li>Contact details</li>
+        <li>Review &amp; submit</li>
+      </ol>
+
+      <div class="note">
+        <h2>Not for emergencies</h2>
+        <p>If someone is in immediate danger, call 111. Do not put yourself at risk to make a report.</p>
+      </div>
+    </aside>
+
+    <section class="card card-steps">
+      <p class="eyebrow">Step 3 of 5</p>
+      <h1>Tell us what you’ve seen</h1>
+      <p class="sub">A few clear details help the team understand the problem before they visit.</p>
+
+      <label class="field-label" for="title">Short title (required)</label>
+      <input class="text-input" id="title" type="text" value="Pothole outside 24 Kōwhai Street" aria-describedby="title-hint">
+      <p class="hint" id="title-hint">Keep it brief and specific. For example: “Broken swing at the park”.</p>
+
+      <label class="field-label" for="description">Describe the problem (required)</label>
+      <textarea class="textarea tall" id="description" aria-describedby="description-hint">There is a pothole on the road outside number 24, beside the bus stop. It is about 40 cm wide. Vehicles are swerving to avoid it.</textarea>
+      <p class="hint" id="description-hint">Include what is damaged, its size and any safety concerns. Do not include personal details.</p>
+
+      <p class="field-label tight">Photos (optional)</p>
+      <p class="help" id="photo-rules">A wide shot and a close-up can help. Only take photos if it is safe.</p>
+
+      <div class="dropzone">
+        <p class="dropzone-title">Drag photos here or choose from your device</p>
+        <input class="visually-hidden" id="photos" type="file" accept="image/jpeg,image/png,image/heic" multiple aria-describedby="photo-rules photo-status">
+        <label class="choose" for="photos">Choose photos</label>
+        <p class="dropzone-info">JPG, PNG or HEIC • Up to 5 photos • 10 MB per photo</p>
+      </div>
+      <p class="hint" id="photo-status">No photos added. You can continue without a photo.</p>
+
+      <div class="callout callout-tint">
+        <strong>Keep people’s information private</strong>
+        <p>Avoid faces, number plates and private documents. You can remove a photo before submitting.</p>
+      </div>
+
+      <div class="form-actions">
+        <a class="nav-btn nav-back" href="location.html">Back</a>
+        <a class="nav-btn nav-next" href="#">Continue to contact details</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>FixIt is a Council service for reporting problems in your community.</span>
+    <ul>
+      <li><a href="#">Privacy statement</a></li>
+      <li><a href="#">Accessibility</a></li>
+      <li><a href="#">Contact Council</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

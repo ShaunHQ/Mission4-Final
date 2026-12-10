@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FixIt – Create your account</title>
+<meta name="claude:search" content="A static sign-up page for FixIt, a council service for reporting problems in the community. A dark green panel on the left explains the service and a white card on the right holds a create-account form. Looks like a clean local government account registration page, shown with a red error banner above the form, sized for a 1366px desktop screen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div>
+      <div class="brand">FixIt</div>
+      <span class="tag">Kaitiakitanga: looking after our shared spaces</span>
+    </div>
+    <nav>
+      <a class="register" href="#">Register</a>
+      <a href="#">Sign in</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="grid">
+    <section class="hero">
+      <span class="pill">Council reporting service</span>
+      <h1>Look after the places we share.</h1>
+      <p>Report a problem in your neighbourhood, then follow it until it’s fixed. Every report gets a reply.</p>
+      <ol class="steps">
+        <li>See where each report is up to</li>
+        <li>Read the Council’s reply</li>
+        <li>Get an update when it’s fixed</li>
+      </ol>
+      <svg class="waves" viewBox="0 0 534 105" preserveAspectRatio="none" fill="none" stroke="rgb(255 255 255 / .35)" stroke-width="1.2" aria-hidden="true">
+        <path d="M0 14C60 0 110 6 180 18S320 36 380 24 480 -2 534 6"/>
+        <path d="M0 42C60 28 110 34 180 46S320 64 380 52 480 26 534 34"/>
+        <path d="M0 70C60 56 110 62 180 74S320 92 380 80 480 54 534 62"/>
+      </svg>
+    </section>
+
+    <section class="card">
+      <h2>Create your account</h2>
+      <p class="sub">Track your reports and get updates.</p>
+
+      <div class="alert" role="alert">
+        <svg viewBox="0 0 22 22" aria-hidden="true">
+          <circle cx="11" cy="11" r="11" fill="currentColor"/>
+          <path d="M11 5.5v6.5M11 15.6h.01" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        Fix 2 things to continue.
+      </div>
+
+      <label for="name">Full name (optional)</label>
+      <div class="field"><input id="name" type="text" autocomplete="name"></div>
+
+      <label for="contact">Email or mobile number</label>
+      <div class="field"><input id="contact" type="text" autocomplete="username"></div>
+
+      <label for="pw">Password</label>
+      <div class="field">
+        <input id="pw" type="password" autocomplete="new-password">
+        <button class="show" type="button" id="toggle" aria-controls="pw">Show</button>
+      </div>
+      <p class="hint">At least 8 characters.</p>
+
+      <label class="check">
+        <input type="checkbox">
+        <span>Send me updates about my reports. Read the <a href="#">privacy statement</a>.</span>
+      </label>
+
+      <button class="btn" type="button">Create account</button>
+
+      <div class="links">
+        <p>Already have an account? <a href="#">Sign in</a></p>
+        <p>Rather not? <a href="#">Continue as guest</a></p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>FixIt is a Council service for reporting problems in your community.</span>
+    <ul>
+      <li><a href="#">Privacy statement</a></li>
+      <li><a href="#">Accessibility</a></li>
+      <li><a href="#">Contact Council</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+document.getElementById('toggle').addEventListener('click', function () {
+  var pw = document.getElementById('pw'), hidden = pw.type === 'password';
+  pw.type = hidden ? 'text' : 'password';
+  this.textContent = hidden ? 'Hide' : 'Show';
+});
+</script>
+</body>
+</html>

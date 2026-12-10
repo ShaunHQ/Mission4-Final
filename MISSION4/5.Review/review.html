@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FixIt – Check your report</title>
+<meta name="claude:search" content="Step 5 of 5 of a FixIt council problem-reporting form. A dark green sidebar shows progress with steps 1 to 4 completed and step 5 current, and a white card lets the person check their report before sending: four summary boxes (problem type, location, details and photos, contact details) each with an edit link, a what-happens-next list, consent text, and Back and Submit report buttons. Sized for a 1366px desktop screen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-problem">
+<header class="header-light">
+  <div class="wrap">
+    <div>
+      <div class="brand">FixIt</div>
+      <span class="tag">Kaitiakitanga: looking after our shared spaces</span>
+    </div>
+    <nav>
+      <a class="register" href="#">Register</a>
+      <a href="#">Sign in</a>
+    </nav>
+  </div>
+</header>
+
+<main class="main-top">
+  <div class="grid grid-steps">
+    <aside class="sidebar">
+      <p class="side-title">Look after the places we share.</p>
+      <p class="intro">Tell us what needs attention in your neighbourhood.</p>
+
+      <ol class="progress" aria-label="Progress">
+        <li class="is-done"><span>Problem type<small>Completed</small></span></li>
+        <li class="is-done"><span>Location<small>Completed</small></span></li>
+        <li class="is-done"><span>Details &amp; photos<small>Completed</small></span></li>
+        <li class="is-done"><span>Contact details<small>Completed</small></span></li>
+        <li class="is-current" aria-current="step"><span>Review &amp; submit<small>Current step</small></span></li>
+      </ol>
+
+      <div class="note">
+        <h2>Not for emergencies</h2>
+        <p>If someone is in immediate danger, call 111. Do not put yourself at risk to make a report.</p>
+      </div>
+    </aside>
+
+    <section class="card card-steps">
+      <p class="eyebrow">Step 5 of 5</p>
+      <h1>Check your report</h1>
+      <p class="sub">Make sure the details are right. Your report has not been sent yet.</p>
+
+      <div class="review">
+        <section class="review-card" aria-labelledby="r-type">
+          <div class="review-head">
+            <h2 id="r-type">1. Problem type</h2>
+            <a href="problem.html">Edit type</a>
+          </div>
+          <p>Roads &amp; footpaths</p>
+        </section>
+
+        <section class="review-card" aria-labelledby="r-location">
+          <div class="review-head">
+            <h2 id="r-location">2. Location</h2>
+            <a href="location.html">Edit location</a>
+          </div>
+          <p><strong>24 Kōwhai Street</strong></p>
+          <p>On the road outside number 24, beside the bus stop.</p>
+        </section>
+
+        <section class="review-card" aria-labelledby="r-details">
+          <div class="review-head">
+            <h2 id="r-details">3. Details &amp; photos</h2>
+            <a href="details.html">Edit details</a>
+          </div>
+          <p><strong>Pothole outside 24 Kōwhai Street</strong></p>
+          <p>There is a pothole on the road outside number 24, beside the bus stop. It is about 40 cm wide. Vehicles are swerving to avoid it.</p>
+          <p class="muted">Photos: None added (optional)</p>
+        </section>
+
+        <section class="review-card" aria-labelledby="r-contact">
+          <div class="review-head">
+            <h2 id="r-contact">4. Contact details</h2>
+            <a href="contact.html">Edit contact</a>
+          </div>
+          <dl class="review-list">
+            <div><dt>Name</dt><dd>Aroha Taylor</dd></div>
+            <div><dt>Email</dt><dd>aroha@example.com</dd></div>
+            <div><dt>Mobile</dt><dd>Not provided</dd></div>
+            <div><dt>Progress updates</dt><dd>Email</dd></div>
+          </dl>
+        </section>
+      </div>
+
+      <div class="callout callout-tint">
+        <strong>What happens next?</strong>
+        <ol class="next-steps">
+          <li>You’ll see a confirmation with your report reference.</li>
+          <li>We’ll email a copy to aroha@example.com.</li>
+          <li>The Council will review it and send you a reply.</li>
+        </ol>
+      </div>
+
+      <p class="fine consent">By submitting, you confirm these details are accurate to the best of your knowledge. Your contact details are used to handle this report.</p>
+      <a class="fine-link" href="#">Read the privacy statement</a>
+
+      <div class="form-actions">
+        <a class="nav-btn nav-back" href="contact.html">Back</a>
+        <a class="nav-btn nav-next" href="confirmation.html">Submit report</a>
+      </div>
+      <p class="fine">Select “Submit report” once, then wait for confirmation.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>FixIt is a Council service for reporting problems in your community.</span>
+    <ul>
+      <li><a href="#">Privacy statement</a></li>
+      <li><a href="#">Accessibility</a></li>
+      <li><a href="#">Contact Council</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
